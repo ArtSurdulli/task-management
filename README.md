@@ -35,7 +35,7 @@ On top of the assignment requirements, the UI also has a small set of native-fee
 ## Setup
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/ArtSurdulli/task-management.git
 cd pritech-tasks
 npm install
 npx expo start
