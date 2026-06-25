@@ -1,4 +1,4 @@
-# Pritech Tasks
+# task-management
 
 A task management app built with React Native and Expo — add, complete, search, and filter tasks, with everything persisted locally.
 
@@ -36,12 +36,37 @@ On top of the assignment requirements, the UI also has a small set of native-fee
 
 ```bash
 git clone https://github.com/ArtSurdulli/task-management.git
-cd pritech-tasks
+cd task-management
 npm install
 npx expo start
 ```
 
 Scan the QR code with the **Expo Go** app (iOS/Android) to run it on a device, or press `i` / `a` in the terminal to launch an iOS/Android simulator. The app targets Expo Go for SDK 54.
+
+## Troubleshooting
+
+**"Project is incompatible with this version of Expo Go"** — the app targets SDK 54. Update Expo Go on your device to a version that supports SDK 54.
+
+**"Could not connect to the server" / app won't load after scanning** — the phone and computer must be on the same Wi-Fi. Networks that block device-to-device traffic (office, university, public hotspots) will cause this. Switch to tunnel mode:
+```bash
+npx expo start --tunnel
+```
+The first run may prompt to install `@expo/ngrok` — accept it.
+
+**QR code points to `localhost` or `127.0.0.1`** — force LAN mode:
+```bash
+npx expo start --lan
+```
+
+**Stale cache / unexpected bundling errors after install** — clear the Metro cache:
+```bash
+npx expo start -c
+```
+
+**Port 8081 already in use** — start on a different port:
+```bash
+npx expo start --port 8082
+```
 
 ## Public API
 
