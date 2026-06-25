@@ -49,4 +49,11 @@ On first launch (when there's no data in storage yet), the app fetches 5 sample 
 
 ## Screenshots
 
-<!-- add screenshots here -->
+| | | |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/IMG_1.jpg" width="220"> | <img src="assets/screenshots/IMG_2.jpg" width="220"> | <img src="assets/screenshots/IMG_3.jpg" width="220"> |
+| Task list with all tasks | Active filter showing incomplete tasks | Completed filter showing finished tasks |
+| <img src="assets/screenshots/IMG_4.jpg" width="220"> | <img src="assets/screenshots/IMG_5.jpg" width="220"> | <img src="assets/screenshots/IMG_6.jpg" width="220"> |
+| Delete confirmation dialog | Empty state when nothing is completed | Searching for a task by title |
+| <img src="assets/screenshots/IMG_7.jpg" width="220"> | <img src="assets/screenshots/IMG_8.jpg" width="220"> | <img src="assets/screenshots/IMG_9.jpg" width="220"> |
+| No results when the search has no match | Creating a new task | Form validation when the title is empty |
